@@ -1,6 +1,6 @@
 """
 =============================================================================
-QUESTION 3.1 — PREDICTING FITNESS FOR HIGH-INTENSITY TRAINING
+PREDICTING FITNESS FOR HIGH-INTENSITY TRAINING
 Multilayer Perceptron (MLP) Classification Model
 =============================================================================
 Dataset : fitness_test.csv
