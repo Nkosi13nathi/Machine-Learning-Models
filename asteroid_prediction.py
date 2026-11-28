@@ -1,6 +1,6 @@
 """
 =============================================================================
-QUESTION 1.2 — PREDICTING ASTEROID DIAMETER
+PREDICTING ASTEROID DIAMETER
 Linear Regression with Gradient Descent (From Scratch)
 =============================================================================
 """
