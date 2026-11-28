@@ -1,6 +1,6 @@
 """
 =============================================================================
-QUESTION 2 — PREDICTING STROKE RISK
+PREDICTING STROKE RISK
 Decision Tree Classification Model
 =============================================================================
 """
